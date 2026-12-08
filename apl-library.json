@@ -1,0 +1,20 @@
+{
+  "name": "pyseq_core",
+  "package": "pyseq-core",
+  "version": "1.0.0",
+  "title": "مكتبة pyseq_core — مكتبة pyseq_core للغة APL للغة APL",
+  "description": "مكتبة pyseq_core للغة APL. كلمات عربية للغة APL تلف حزمة pyseq_core.",
+  "entry": "pyseq_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyseq-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyseq_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyseq_core"
+}
